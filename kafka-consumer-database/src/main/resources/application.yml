@@ -1,5 +1,8 @@
 spring:
+
   kafka:
+    topic:
+      name: wikimedia_recentchange
     consumer:
       bootstrap-servers: localhost:9092
       group-id: myGroup
